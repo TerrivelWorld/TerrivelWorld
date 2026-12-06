@@ -1,0 +1,3 @@
+Imagens da coluna Thumb de main/zona.csv (todas as áreas).
+Proporção 16:9: ideal 1280x720, mínimo aceito 640x360.
+Na planilha, escreva só o nome do arquivo (ex.: capa.png); nomes sempre em letras minúsculas.

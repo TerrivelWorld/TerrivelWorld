@@ -1,0 +1,2 @@
+Imagens da coluna Image de main/zona.csv, usadas na área projects.
+Na planilha, escreva só o nome do arquivo (ex.: projeto.png); nomes sempre em letras minúsculas.

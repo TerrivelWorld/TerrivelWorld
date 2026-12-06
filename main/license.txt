@@ -1,19 +1,18 @@
-Terrivel World - licença do conteúdo / content license
+terrivel world - licença do conteúdo / content license
 
-Copyright (c) 2026 Ricardo O. Terrivel
+Copyright (c) 2026 [SEU NOME]
 
 PORTUGUÊS
 Salvo indicação em contrário, todo o conteúdo original deste site (textos, descrições,
 desenhos e imagens criados pelo autor, e o material da Entropia) está licenciado sob a
 Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0).
 
-Resumo:
+Resumo (não substitui o texto legal):
   - Você pode compartilhar (copiar e redistribuir, sem alterar) o material em qualquer meio ou formato,
     desde que dê crédito ao autor, indique a licença e não sugira que o autor endossa você ou o seu uso.
   - Você não pode usar o material para fins comerciais.
   - Você não pode remixar, transformar ou criar obras derivadas a partir do material
     (por exemplo, livros, adaptações ou outras mídias), nem distribuir versões modificadas.
-  - É considerado como parte de Entropia toda e qualquer criação derivada da interação do jogador-autor acima listado com os jogos listados no site, assim como toda composição derivada destas criações
 
 Texto legal completo: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
 Resumo oficial:       https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -28,13 +27,12 @@ Unless otherwise noted, all original content on this site (texts, descriptions, 
 images created by the author, and the Entropia material) is licensed under the
 Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license (CC BY-NC-ND 4.0).
 
-Summary:
+Summary (not a substitute for the legal text):
   - You may share (copy and redistribute, unchanged) the material in any medium or format, as long as
     you give credit to the author, link to the license and do not suggest the author endorses you or your use.
   - You may not use the material for commercial purposes.
   - You may not remix, transform or build upon the material (for example books, adaptations or other media),
     nor distribute modified versions.
-  - Are considered part of Entropia any and all creations derived from the interaction between the player-author listed above and the games listed on the website, as well as any compositions derived from these creations.
 
 Full legal code: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
 Official summary: https://creativecommons.org/licenses/by-nc-nd/4.0/

@@ -1,26 +1,7 @@
 // Página Gamelog: lê ../main/lista.csv e monta os cartões. Depende de ../main/site.js (TW).
 // Imagens (sempre dentro de gamelog/): CreationImage -> char/ ; GameLogo, ImageMain e ImageLink -> images/ . Basta o nome do arquivo na planilha (convertido para minúsculas).
 const imgSrc=(v,dir)=>!v?'':(/^(https?:|data:)/i.test(v)?v:dir+'/'+v.replace(/^\.?\/+/,'').toLowerCase());
-function parseCSV(t){
- const first=t.split(/\r?\n/,1)[0],cnt=c=>first.split(c).length-1;
- const d=[',',';','\t'].sort((a,b)=>cnt(b)-cnt(a))[0];
- const rows=[];let row=[],f='',q=false;
- for(let i=0;i<t.length;i++){const c=t[i];
-  if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
-  else if(c==='"')q=true;
-  else if(c===d){row.push(f);f=''}
-  else if(c==='\n'){row.push(f);rows.push(row);row=[];f=''}
-  else if(c!=='\r')f+=c}
- if(f!==''||row.length){row.push(f);rows.push(row)}
- const h=rows[0].map(x=>x.trim());
- return rows.slice(1).filter(r=>r.some(x=>x.trim())).map(r=>{const o={};h.forEach((k,i)=>o[k]=(r[i]||'').trim());return o});
-}
-async function loadCSV(url){
- const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);
- const buf=await r.arrayBuffer();let t;
- try{t=new TextDecoder('utf-8',{fatal:true}).decode(buf)}catch(e){t=new TextDecoder('windows-1252').decode(buf)}
- return parseCSV(t.replace(/^\uFEFF/,''));
-}
+const loadCSV=TW.loadCSV;
 (async()=>{
 let RAW;
 try{RAW=await loadCSV('../main/lista.csv')}catch(e){

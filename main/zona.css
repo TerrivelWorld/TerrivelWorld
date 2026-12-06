@@ -1,0 +1,55 @@
+/* Estilos das áreas ludo (Ludoteca) e file (Archive) */
+main h1{margin-bottom:48px}
+.entry{max-width:620px;margin:0 auto 46px;text-align:left;color:var(--cy)}
+.entry h2{margin:0 0 2px;padding:4px 0;font:400 1.05rem/1.6 "Press Start 2P",ui-monospace,monospace;text-transform:uppercase;text-shadow:0 0 4px var(--cyd),0 0 10px color-mix(in srgb,var(--cyd) 85%,transparent),0 0 22px color-mix(in srgb,var(--cyd) 55%,transparent)}
+.etags{margin:0 0 12px;color:var(--cym);font:.8rem/1.6 "Silkscreen",ui-monospace,monospace}
+.edesc{margin:0 0 12px;color:var(--cym);font:italic calc(1rem - 1pt)/1.6 "Merriweather",Georgia,serif}
+.edesc p{margin:0}.edesc p+p{margin-top:8px}
+.elinks{margin:0;line-height:1.7}
+.elinks a{color:var(--cy);text-decoration:underline;text-underline-offset:3px}
+.elinks a:hover,.elinks a:focus-visible{text-shadow:0 0 8px var(--gc)}
+.empty{text-align:center;color:var(--cym)}
+.lcard{max-width:760px;margin:0 auto 30px;display:grid;grid-template-columns:minmax(120px,36%) minmax(0,1fr);column-gap:20px;align-items:start;padding:18px 20px;border:calc(2px + 1pt) solid transparent;border-radius:6px;background:var(--cardbg) padding-box,var(--metal) border-box;background-origin:border-box;color:var(--cy);text-align:left}
+.lthumb{grid-column:1;width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:4px;margin-top:2px}
+.lthumb.ph{border:1px dashed var(--cym);color:var(--cym);font:1.1rem/1.2 "VT323",ui-monospace,monospace;flex-direction:column;gap:2px;padding:4px;word-break:normal}
+.lthumb.ph small{font-size:.9rem;opacity:.8}
+.ltext{grid-column:2;min-width:0}
+.lcard .entry{max-width:none;margin:0;text-align:left}
+.lcard .entry h2{font-size:.95rem;padding:0}
+.lcard .entry>:last-child{margin-bottom:0}
+.lcard.t-paper{background:#fff;border:3px solid #000;border-radius:0;color:#000;box-shadow:none}
+.lcard.t-paper .entry{color:#000}
+.lcard.t-paper .entry h2{font:400 1.5rem/1.2 "Permanent Marker",cursive;text-transform:none;text-shadow:none;color:#000;letter-spacing:0;margin:0 0 4px}
+.lcard.t-paper .etags,.lcard.t-paper .elinks{font:.95rem/1.6 Arial,Helvetica,sans-serif;color:#000}
+.lcard.t-paper .edesc{font:normal 1.05rem/1.55 "Times New Roman",Times,serif;color:#000}
+.lcard.t-paper .elinks a{color:#000;text-decoration:underline;text-shadow:none}
+.lcard.t-paper .lthumb.ph{border:1px dashed #000;color:#000;background:#fff}
+.lcard.t-card{border:12px solid transparent;border-radius:18px;padding:16px 18px;color:#fff;background:radial-gradient(ellipse at 50% 30%,#35a35c 0%,#1f7d41 48%,#0e4a27 100%) padding-box,repeating-linear-gradient(94deg,rgba(0,0,0,.09) 0 2px,transparent 2px 8px) border-box,linear-gradient(135deg,#8a5a2b,#c28c50 18%,#7a4a20 40%,#b77e42 62%,#6e421b 82%,#a8743a) border-box;background-origin:border-box;box-shadow:inset 0 0 26px rgba(0,0,0,.5),0 4px 14px rgba(0,0,0,.5)}
+.lcard.t-card .entry{color:#fff}
+.lcard.t-card .entry h2{font:400 1.5rem/1.3 Sancreek,Georgia,serif;text-transform:none;letter-spacing:0;text-shadow:0 1px 3px rgba(0,0,0,.55);color:#fff;margin:0 0 6px}
+.lcard.t-card .etags,.lcard.t-card .elinks{font:.95rem/1.8 Arial,Helvetica,sans-serif;color:#fff}
+.lcard.t-card .edesc{font:normal 1.05rem/1.55 "Times New Roman",Times,serif;color:#fff}
+.lcard.t-card .elinks a{color:#fff;text-decoration:underline;text-shadow:none}
+.lcard.t-card .lthumb{border:2px solid rgba(255,255,255,.7)}
+.lcard.t-card .lthumb.ph{border:2px dashed rgba(255,255,255,.75);color:#fff}
+.lcard .suit{display:inline-block;margin:0 .4em;font:400 1.05em/1 Arial,"Segoe UI Symbol",sans-serif;text-shadow:none;text-decoration:none}
+.lcard .etags .suit{margin:0}
+.lcard .elinks .suit:first-child{margin-left:0}
+.lcard{position:relative}
+.lcard.t-paper{padding:28px 26px 26px;clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),calc(100% - 34px) 100%,0 100%)}
+.lcard.t-paper::before,.lcard.t-paper::after{content:"";position:absolute;right:-3px;bottom:-3px;width:34px;height:34px;pointer-events:none}
+.lcard.t-paper::before{background:#000;clip-path:polygon(100% 0,0 100%,0 0)}
+.lcard.t-paper::after{background:linear-gradient(135deg,#fff 0%,#dcdcdc 55%,#b0b0b0 100%);clip-path:polygon(3px 3px,calc(100% - 7.24px) 3px,3px calc(100% - 7.24px))}
+.tack{position:absolute;top:7px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 10%,hsl(var(--h) 85% 58%) 32%,hsl(var(--h) 80% 34%) 100%);box-shadow:1px 2px 2px rgba(0,0,0,.45)}
+.lcard.t-card .coin{position:absolute;right:9px;bottom:9px;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6b0 0,#f7d23a 30%,#d9a40f 70%,#9a6a00 100%);box-shadow:inset 0 0 0 2px #f1c232,inset 0 0 0 3px rgba(110,70,0,.65),1px 2px 3px rgba(0,0,0,.55)}
+.lcard.t-board{border:12px solid transparent;border-radius:18px;padding:16px 18px;color:#fff;background:radial-gradient(ellipse at 50% 30%,#8a1a1a 0%,#5c1013 50%,#2b0608 100%) padding-box,radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.6px) 0 0/5px 5px border-box,repeating-linear-gradient(45deg,rgba(255,255,255,.04) 0 1px,transparent 1px 4px) border-box,linear-gradient(145deg,#1b1b1d,#2b2b2e 45%,#141416) border-box;background-origin:border-box;box-shadow:inset 0 0 0 2px #ff4fd8,inset 0 0 14px 3px rgba(255,79,216,.75),inset 0 0 36px rgba(255,79,216,.35),0 4px 14px rgba(0,0,0,.55)}
+.lcard.t-board .entry{color:#fff}
+.lcard.t-board .entry h2{font:400 1.6rem/1.3 "DM Serif Display",Georgia,serif;text-transform:none;letter-spacing:0;text-shadow:0 1px 3px rgba(0,0,0,.55);color:#fff;margin:0 0 6px}
+.lcard.t-board .etags,.lcard.t-board .elinks{font:.95rem/1.8 Arial,Helvetica,sans-serif;color:#fff}
+.lcard.t-board .edesc{font:normal 1.05rem/1.55 "Times New Roman",Times,serif;color:#fff}
+.lcard.t-board .elinks a{color:#fff;text-decoration:underline;text-shadow:none}
+.lcard.t-board .lthumb{border:2px solid rgba(255,255,255,.7)}
+.lcard.t-board .lthumb.ph{border:2px dashed rgba(255,255,255,.75);color:#fff}
+.entry h2,.lcard .entry h2,.lcard.t-paper .entry h2,.lcard.t-card .entry h2,.lcard.t-board .entry h2{line-height:1.4;margin-bottom:calc(2px - .2em)}
+.entry .etags,.lcard .entry .etags,.lcard.t-paper .etags,.lcard.t-card .etags,.lcard.t-board .etags{line-height:1.5;margin-top:-.25em;margin-bottom:18px}
+@media (max-width:520px){.lcard{grid-template-columns:minmax(0,1fr)}.lthumb,.ltext{grid-column:1}.lthumb{margin:0 0 14px}}
